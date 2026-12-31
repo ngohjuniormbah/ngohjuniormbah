@@ -1,20 +1,16 @@
 
 <div align="center">
 
-# Hello, I'm NGOH JUNIOR MBAH 
-
-### Software Engineer | Machine Learning Engineer | AI Researcher
-
-Building intelligent systems, researching AI alignment and exploring mechanistic interpretability.
+![Hello, I'm NGOH JUNIOR MBAH — Software Engineer | Machine Learning Engineer | AI Researcher. Building intelligent systems, researching AI alignment and exploring mechanistic interpretability.](./profile-banner.png)
 
 [LinkedIn](https://www.linkedin.com/in/ngoh-theophilus-jrn-b94620282/) •
-[Email](mailto:nmbah761@gmail.com, ngohjuniormbah@gmail.com)
+[Email](mailto:nmbah761@gmail.com,ngohjuniormbah@gmail.com)
 
 </div>
 
 ---
 
- About Me
+## **About Me**
 
 I'm a software engineer and machine learning engineer
 interested in building intelligent systems and understanding
@@ -25,7 +21,7 @@ how advanced AI models work.
 -  Building and experimenting with ML and LLM applications.
 -  Interested in AI safety, model behavior and interpretability.
 
- Technical Arsenal
+## **Technical Arsenal**
 
  Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -50,13 +46,13 @@ how advanced AI models work.
 - LLM Evaluation
 - Agentic AI Systems
 
- GitHub Statistics
+## **GitHub Statistics**
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=ngohjuniormbah&show_icons=true&theme=tokyonight)
+![GitHub Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=ngohjuniormbah&theme=tokyonight)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=ngohjuniormbah&layout=compact&theme=tokyonight)
+![Top Languages](https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ngohjuniormbah&theme=tokyonight)
 
 ![GitHub Streak](https://streak-stats.demolab.com?user=ngohjuniormbah&theme=tokyonight)
 
