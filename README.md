@@ -1,35 +1,33 @@
 
 <div align="center">
 
-# Hello, I'm NGOH JUNIOR MBAH 👋
+# Hello, I'm NGOH JUNIOR MBAH 
 
-### Software Engineer | Machine Learning Engineer | AI Safety Researcher
+### Software Engineer | Machine Learning Engineer | AI Researcher
 
 Building intelligent systems, researching AI alignment and exploring mechanistic interpretability.
 
-[LinkedIn](YOUR_LINKEDIN_URL) •
-[Portfolio](YOUR_PORTFOLIO_URL) •
-[Email](mailto:YOUR_EMAIL)
+[LinkedIn](https://www.linkedin.com/in/ngoh-theophilus-jrn-b94620282/) •
+[Email](mailto:nmbah761@gmail.com, ngohjuniormbah@gmail.com)
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+ About Me
 
 I'm a software engineer and machine learning engineer
 interested in building intelligent systems and understanding
 how advanced AI models work.
 
-- 🔭 Working on AI research and agentic systems.
-- 🧠 Exploring AI alignment and mechanistic interpretability.
-- 🤖 Building and experimenting with ML and LLM applications.
-- 🔬 Interested in AI safety, model behavior and interpretability.
-- 🌍 Based in Cameroon.
+-  Working on AI research and agentic systems.
+-  Exploring AI alignment and mechanistic interpretability.
+-  Building and experimenting with ML and LLM applications.
+-  Interested in AI safety, model behavior and interpretability.
 
-## 🛠️ Technical Arsenal
+ Technical Arsenal
 
-### Programming Languages
+ Programming Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
@@ -44,7 +42,7 @@ how advanced AI models work.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-## 🔬 Research Interests
+ Research Interests
 
 - AI Alignment
 - Mechanistic Interpretability
@@ -52,7 +50,7 @@ how advanced AI models work.
 - LLM Evaluation
 - Agentic AI Systems
 
-## 📊 GitHub Statistics
+ GitHub Statistics
 
 <div align="center">
 
